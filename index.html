@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10192b">
+<title>Starlume: Tile Garden — Privacy Policy</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap');
+:root{--bg:#0c1424;--panel:#131f34;--panel2:#1a2942;--line:rgba(191,211,255,.13);--text:#edf3ff;--muted:#a7b6d2;--gold:#f2d28a;--mint:#a9e6ce;--lav:#c8c1ff;--shadow:0 24px 70px rgba(0,0,0,.35)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--text);font-family:'DM Sans',sans-serif;background:radial-gradient(ellipse at 15% 0%,#26385a 0,transparent 36%),radial-gradient(ellipse at 90% 20%,#253454 0,transparent 28%),var(--bg);min-height:100vh}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(to bottom,black,transparent 85%)}
+a{color:inherit}.shell{width:min(1180px,calc(100% - 36px));margin:auto;position:relative}
+header{padding:26px 0 18px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.brand{display:flex;align-items:center;gap:13px}.logo{width:48px;height:48px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(145deg,#f5dfa8,#c49b5b);color:#263047;font-size:25px;box-shadow:0 7px 25px #d6b46b33}
+.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:2.8px;text-transform:uppercase}.brand strong{font-family:'Playfair Display',serif;font-size:20px;letter-spacing:.2px}
+.pill{border:1px solid #d8c18a55;color:var(--gold);padding:9px 14px;border-radius:30px;font-size:12px;letter-spacing:.7px;background:#f2d28a0c}
+.hero{margin:22px 0 28px;padding:clamp(26px,5vw,56px);border:1px solid var(--line);border-radius:28px;background:linear-gradient(120deg,rgba(30,47,75,.96),rgba(19,31,52,.9)),linear-gradient(45deg,#293b5d,#111b2e);box-shadow:var(--shadow);position:relative;overflow:hidden}
+.hero:after{content:"✦";position:absolute;right:7%;top:3%;font-size:clamp(110px,18vw,220px);color:#f2d28a;opacity:.08;transform:rotate(12deg)}
+.eyebrow{color:var(--mint);font-size:11px;letter-spacing:3px;text-transform:uppercase;font-weight:700}
+h1{font:700 clamp(35px,6vw,62px)/1.05 'Playfair Display',serif;margin:13px 0;color:#fff;max-width:680px}
+.hero p{max-width:620px;color:#c2cde0;line-height:1.75;margin:0 0 24px;font-size:15px}
+.meta{display:flex;gap:10px;flex-wrap:wrap}.meta span{font-size:12px;color:#d6dfef;background:#ffffff0b;border:1px solid #ffffff16;border-radius:9px;padding:8px 11px}
+.layout{display:grid;grid-template-columns:250px minmax(0,1fr);gap:22px;align-items:start;padding-bottom:70px}
+nav{position:sticky;top:18px;padding:18px;border-radius:20px;border:1px solid var(--line);background:#121e32d9;backdrop-filter:blur(14px)}
+.navtitle{font-size:10px;color:#8194b7;letter-spacing:2px;text-transform:uppercase;margin:3px 9px 12px}
+nav a{display:flex;gap:10px;align-items:center;text-decoration:none;color:#aebdd5;font-size:12px;padding:10px;border-radius:10px;margin:2px 0;transition:.2s}
+nav a:hover,nav a.active{background:#ffffff0d;color:var(--gold)}nav a i{font-style:normal;color:#8295b7;font-size:10px;width:18px}
+.content{min-width:0}.section{padding:25px 27px;margin-bottom:14px;border:1px solid var(--line);border-radius:19px;background:linear-gradient(145deg,rgba(25,39,63,.96),rgba(17,29,48,.96));scroll-margin-top:20px}
+.section-head{display:flex;gap:13px;align-items:center;margin-bottom:15px}.icon{width:38px;height:38px;display:grid;place-items:center;border-radius:12px;background:#f2d28a13;border:1px solid #f2d28a30;font-size:18px}
+h2{font:600 21px 'Playfair Display',serif;margin:0;color:#f7e6bd}.section p{font-size:13.5px;line-height:1.8;color:#c0cce0;margin:10px 0}
+.section ul{padding-left:20px;margin:10px 0;color:#c0cce0}.section li{font-size:13.5px;line-height:1.8;padding:3px 0}.section li::marker{color:var(--mint)}
+.callout{margin-top:14px;padding:14px 16px;border-radius:12px;background:#a9e6ce0b;border:1px solid #a9e6ce28;color:#c9eadd;font-size:13px;line-height:1.7}
+.email{color:var(--gold);text-decoration:none;border-bottom:1px dashed #f2d28a88}.email:hover{color:#fff}
+.retention{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:15px}
+.stat{padding:14px;border-radius:13px;background:#ffffff08;border:1px solid var(--line)}.stat strong{display:block;color:var(--mint);font:700 22px 'Playfair Display',serif}.stat span{font-size:11px;color:#aebdd5;line-height:1.5}
+footer{border-top:1px solid var(--line);padding:25px 0 38px;color:#8192ae;font-size:11px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.toplink{color:var(--gold);text-decoration:none}.sparkle{color:var(--gold)}
+@media(max-width:800px){.layout{grid-template-columns:1fr}nav{position:relative;top:auto;display:flex;overflow:auto;gap:4px;padding:10px}.navtitle{display:none}nav a{white-space:nowrap;padding:9px 11px}nav a i{display:none}.section{padding:21px}.hero{margin-top:12px}}
+@media(max-width:480px){.shell{width:min(100% - 22px,1180px)}header{padding-top:18px}.brand strong{font-size:17px}.pill{font-size:10px;padding:8px}.retention{grid-template-columns:1fr}.section p,.section li{font-size:13px}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header>
+  <div class="brand"><div class="logo">✦</div><div><small>InpactGame presents</small><strong>Starlume: Tile Garden</strong></div></div>
+  <div class="pill">✧ PLAYER CARE · PRIVACY</div>
+</header>
+<main>
+<section class="hero">
+  <div class="eyebrow">A safe place to bloom</div>
+  <h1>Your privacy,<br>our promise.</h1>
+  <p>Chào mừng bạn đến với khu vườn Starlume. Chính sách này giải thích cách InpactGame thu thập, sử dụng, lưu giữ và bảo vệ thông tin khi bạn sử dụng ứng dụng.</p>
+  <div class="meta"><span>✦ Privacy Policy</span><span>Effective date: 23 Dec 2026</span><span>✧ InpactGame</span></div>
+</section>
+
+<div class="layout">
+<nav aria-label="Mục lục">
+  <div class="navtitle">Garden map · Mục lục</div>
+  <a href="#collection"><i>01</i> Thu thập thông tin</a>
+  <a href="#cookies"><i>02</i> Cookies & tracking</a>
+  <a href="#rights"><i>03</i> Quyền của bạn</a>
+  <a href="#third"><i>04</i> Bên thứ ba</a>
+  <a href="#transfers"><i>05</i> Chuyển dữ liệu</a>
+  <a href="#optout"><i>06</i> Từ chối thu thập</a>
+  <a href="#retention"><i>07</i> Lưu giữ dữ liệu</a>
+  <a href="#children"><i>08</i> Trẻ em</a>
+  <a href="#security"><i>09</i> Bảo mật</a>
+  <a href="#changes"><i>10</i> Thay đổi & đồng ý</a>
+  <a href="#contact"><i>11</i> Liên hệ</a>
+</nav>
+
+<div class="content">
+<section class="section" id="collection">
+ <div class="section-head"><div class="icon">🔎</div><h2>Information Collection and Use</h2></div>
+ <p>Ứng dụng <b>Starlume: Tile Garden</b> dành cho thiết bị di động và các dịch vụ liên quan do <b>InpactGame</b> vận hành (gọi chung là “Ứng dụng”). InpactGame được gọi là “Nhà cung cấp dịch vụ”. Ứng dụng thu thập thông tin khi bạn tải xuống và sử dụng, có thể bao gồm:</p>
+ <ul><li>Địa chỉ Giao thức Internet (IP) của thiết bị.</li><li>Các trang trong Ứng dụng bạn truy cập, ngày và thời điểm truy cập, thời gian bạn ở trên các trang đó.</li><li>Tổng thời gian sử dụng Ứng dụng.</li><li>Hệ điều hành di động bạn đang sử dụng.</li></ul>
+ <p>Để cải thiện trải nghiệm, Nhà cung cấp dịch vụ có thể yêu cầu bạn cung cấp một số thông tin nhận dạng cá nhân. Thông tin được yêu cầu sẽ được lưu giữ và sử dụng theo Chính sách quyền riêng tư này.</p>
+</section>
+
+<section class="section" id="cookies">
+ <div class="section-head"><div class="icon">🍃</div><h2>Cookies and Tracking Technologies</h2></div>
+ <p>Ứng dụng hoặc SDK của bên thứ ba có thể sử dụng cookies, SDK, pixel và các công nghệ tương tự để hỗ trợ chức năng, phân tích hoặc cung cấp dịch vụ. Khi pháp luật hiện hành yêu cầu, Nhà cung cấp dịch vụ sẽ xin sự đồng ý trước khi sử dụng các công nghệ theo dõi không thiết yếu.</p>
+</section>
+
+<section class="section" id="rights">
+ <div class="section-head"><div class="icon">🗝️</div><h2>Your Rights</h2></div>
+ <p>Bạn có thể yêu cầu truy cập, chỉnh sửa hoặc xóa dữ liệu cá nhân mà Nhà cung cấp dịch vụ đang lưu giữ. Nếu việc xử lý dựa trên sự đồng ý, bạn cũng có thể rút lại sự đồng ý đó.</p>
+ <p>Để thực hiện các quyền này, vui lòng liên hệ <a class="email" href="mailto:hvhhhjghhbjkk@gmail.com">hvhhhjghhbjkk@gmail.com</a>.</p>
+ <div class="callout">✧ <b>California privacy rights (CCPA/CPRA)</b><br>Nếu bạn là cư dân California, bạn có quyền biết thông tin cá nhân nào được thu thập; yêu cầu xóa thông tin cá nhân; từ chối việc bán hoặc chia sẻ thông tin cá nhân; và không bị phân biệt đối xử khi thực hiện các quyền này. Liên hệ email ở trên để gửi yêu cầu.</div>
+ <p>Nhà cung cấp dịch vụ có thể sử dụng thông tin bạn cung cấp để gửi thông tin quan trọng, thông báo bắt buộc và, khi pháp luật cho phép, nội dung tiếp thị.</p>
+</section>
+
+<section class="section" id="third">
+ <div class="section-head"><div class="icon">🤝</div><h2>Third Party Access</h2></div>
+ <p>Dữ liệu tổng hợp, đã được ẩn danh có thể được truyền định kỳ đến các dịch vụ bên ngoài nhằm hỗ trợ Nhà cung cấp dịch vụ cải thiện Ứng dụng và dịch vụ. Nhà cung cấp dịch vụ có thể chia sẻ thông tin của bạn với bên thứ ba theo các cách được mô tả trong chính sách này.</p>
+ <p>Nhà cung cấp dịch vụ có thể tiết lộ thông tin do người dùng cung cấp và thông tin được thu thập tự động:</p>
+ <ul><li>Khi pháp luật yêu cầu, ví dụ để tuân thủ trát đòi hầu tòa hoặc quy trình pháp lý tương tự.</li><li>Khi tin tưởng một cách thiện chí rằng việc tiết lộ là cần thiết để bảo vệ quyền lợi, sự an toàn của Nhà cung cấp dịch vụ hoặc người khác, điều tra gian lận hay phản hồi yêu cầu của cơ quan chính phủ.</li><li>Cho các nhà cung cấp dịch vụ đáng tin cậy đang thay mặt Nhà cung cấp dịch vụ thực hiện công việc, không sử dụng độc lập thông tin được chia sẻ và đã đồng ý tuân thủ các quy tắc trong chính sách này.</li></ul>
+ <p>Ứng dụng sử dụng dịch vụ bên thứ ba có chính sách quyền riêng tư riêng về việc xử lý dữ liệu:</p>
+ <ul><li><a class="email" href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Play Services</a></li></ul>
+</section>
+
+<section class="section" id="transfers">
+ <div class="section-head"><div class="icon">🌍</div><h2>International Data Transfers</h2></div>
+ <p>Nhà cung cấp dịch vụ hoặc các nhà cung cấp dịch vụ bên thứ ba có thể chuyển dữ liệu cá nhân đến các quốc gia ngoài quốc gia nơi bạn cư trú, bao gồm cả các quốc gia ngoài Khu vực Kinh tế châu Âu (EEA). Khi luật áp dụng yêu cầu biện pháp bảo vệ cho việc chuyển dữ liệu quốc tế, Nhà cung cấp dịch vụ sẽ sử dụng các cơ chế phù hợp, có thể bao gồm:</p>
+ <ul><li>Điều khoản hợp đồng tiêu chuẩn (SCC) được Ủy ban châu Âu phê duyệt.</li><li>Quyết định về mức độ bảo vệ đầy đủ hoặc cơ chế chuyển dữ liệu khác được pháp luật công nhận.</li><li>Sự đồng ý của bạn, khi được yêu cầu và pháp luật cho phép.</li></ul>
+ <p>Luật bảo vệ dữ liệu ở các quốc gia khác có thể khác với luật tại nơi bạn sinh sống. Khi pháp luật yêu cầu, Nhà cung cấp dịch vụ sẽ áp dụng biện pháp bảo vệ phù hợp và xin mọi sự đồng ý cần thiết.</p>
+</section>
+
+<section class="section" id="optout">
+ <div class="section-head"><div class="icon">🚪</div><h2>Opt-Out Rights</h2></div>
+ <p>Bạn có thể ngừng việc thu thập thông tin tiếp theo từ thiết bị di động bằng cách gỡ cài đặt Ứng dụng. Việc gỡ cài đặt sẽ ngừng Ứng dụng thu thập dữ liệu từ thiết bị của bạn, nhưng không tự động xóa thông tin đã được truyền đến Nhà cung cấp dịch vụ hoặc bên thứ ba.</p>
+ <p>Để yêu cầu xóa dữ liệu cá nhân, rút lại sự đồng ý hoặc thực hiện các quyền của mình, hãy liên hệ <a class="email" href="mailto:hvhhhjghhbjkk@gmail.com">hvhhhjghhbjkk@gmail.com</a>.</p>
+</section>
+
+<section class="section" id="retention">
+ <div class="section-head"><div class="icon">⏳</div><h2>Data Retention Policy</h2></div>
+ <p>Nhà cung cấp dịch vụ lưu giữ dữ liệu cá nhân trong khoảng thời gian cần thiết cho các mục đích đã nêu:</p>
+ <div class="retention">
+  <div class="stat"><strong>12 tháng</strong><span>Dữ liệu do người dùng cung cấp: trong thời gian sử dụng Ứng dụng và thêm 12 tháng, trừ khi luật yêu cầu lâu hơn.</span></div>
+  <div class="stat"><strong>24 tháng</strong><span>Dữ liệu thu thập tự động: tối đa 24 tháng kể từ ngày thu thập, trừ khi cần lưu lâu hơn để tuân thủ pháp luật.</span></div>
+  <div class="stat"><strong>Vô thời hạn</strong><span>Dữ liệu tổng hợp và ẩn danh: được lưu giữ vô thời hạn vì không còn nhận dạng bạn.</span></div>
+  <div class="stat"><strong>Theo luật</strong><span>Dữ liệu cần thiết để tuân thủ pháp luật: lưu giữ trong thời hạn luật hiện hành yêu cầu.</span></div>
+ </div>
+ <p>Bạn có thể yêu cầu xóa dữ liệu cá nhân, tùy thuộc vào nghĩa vụ lưu giữ theo pháp luật. Một số dữ liệu do người dùng cung cấp có thể cần thiết để Ứng dụng hoạt động đúng cách. Để yêu cầu xóa dữ liệu đã gửi qua Ứng dụng, vui lòng liên hệ <a class="email" href="mailto:hvhhhjghhbjkk@gmail.com">hvhhhjghhbjkk@gmail.com</a>.</p>
+</section>
+
+<section class="section" id="children">
+ <div class="section-head"><div class="icon">🧸</div><h2>Children</h2></div>
+ <p>Ứng dụng không dành cho trẻ em dưới 16 tuổi hoặc độ tuổi cao hơn nếu pháp luật hiện hành yêu cầu. Nhà cung cấp dịch vụ không cố ý yêu cầu dữ liệu từ trẻ em hoặc tiếp thị Ứng dụng cho trẻ em.</p>
+ <p>Khi pháp luật yêu cầu sự đồng ý của cha mẹ hoặc người giám hộ, Ứng dụng không dành cho việc sử dụng nếu chưa có sự đồng ý đó. Nhà cung cấp dịch vụ không cố ý thu thập trái pháp luật thông tin nhận dạng cá nhân của trẻ dưới 16 tuổi. Nếu phát hiện trẻ đã cung cấp thông tin cá nhân, Nhà cung cấp dịch vụ sẽ xóa thông tin đó khỏi máy chủ ngay lập tức. Cha mẹ hoặc người giám hộ biết việc này vui lòng liên hệ <a class="email" href="mailto:hvhhhjghhbjkk@gmail.com">hvhhhjghhbjkk@gmail.com</a> để Nhà cung cấp dịch vụ có thể thực hiện biện pháp cần thiết.</p>
+</section>
+
+<section class="section" id="security">
+ <div class="section-head"><div class="icon">🛡️</div><h2>Security</h2></div>
+ <p>Nhà cung cấp dịch vụ quan tâm đến việc bảo vệ tính bảo mật thông tin của bạn và áp dụng các biện pháp bảo vệ vật lý, điện tử và quy trình nhằm bảo vệ thông tin được xử lý và lưu giữ.</p>
+ <p><b>Data Breach Notification:</b> Nếu xảy ra vi phạm dữ liệu ảnh hưởng đến dữ liệu cá nhân của bạn, Nhà cung cấp dịch vụ sẽ thông báo theo yêu cầu của pháp luật hiện hành, bao gồm, khi cần thiết, thông tin về bản chất của vi phạm và các bước đang được thực hiện để xử lý.</p>
+</section>
+
+<section class="section" id="changes">
+ <div class="section-head"><div class="icon">📜</div><h2>Changes & Your Consent</h2></div>
+ <p>Nhà cung cấp dịch vụ có thể cập nhật Chính sách quyền riêng tư theo thời gian. Các thay đổi quan trọng sẽ được thông báo bằng cách đăng chính sách đã cập nhật kèm ngày hiệu lực. Khi pháp luật yêu cầu, Nhà cung cấp dịch vụ sẽ xin sự đồng ý của bạn trước khi các thay đổi quan trọng có hiệu lực.</p>
+ <p>Các phiên bản trước đây sẽ được lưu giữ và cung cấp theo yêu cầu qua email <a class="email" href="mailto:hvhhhjghhbjkk@gmail.com">hvhhhjghhbjkk@gmail.com</a>.</p>
+ <p>Khi việc xử lý dựa trên sự đồng ý, bạn thể hiện sự đồng ý bằng cách chủ động chọn tham gia tính năng hoặc hành động liên quan. Bạn có thể rút lại sự đồng ý bất cứ lúc nào mà không ảnh hưởng đến việc xử lý đã diễn ra trước khi rút lại. Việc xử lý dựa trên các căn cứ hợp pháp khác được thực hiện như mô tả trong chính sách này.</p>
+ <div class="callout">✦ Chính sách này có hiệu lực từ ngày <b>23/12/2026</b>.</div>
+</section>
+
+<section class="section" id="contact">
+ <div class="section-head"><div class="icon">💌</div><h2>Contact Us</h2></div>
+ <p>Nếu bạn có câu hỏi về quyền riêng tư khi sử dụng Ứng dụng hoặc về các hoạt động xử lý dữ liệu, vui lòng liên hệ Nhà cung cấp dịch vụ:</p>
+ <p><a class="email" href="mailto:hvhhhjghhbjkk@gmail.com">hvhhhjghhbjkk@gmail.com</a></p>
+ <div class="callout">Cảm ơn bạn đã ghé thăm khu vườn Starlume. Sự tin tưởng của bạn giúp khu vườn tiếp tục phát triển. <span class="sparkle">✧</span></div>
+</section>
+</div>
+</div>
+</main>
+<footer><span>© 2026 InpactGame · Starlume: Tile Garden</span><a class="toplink" href="#">Back to the stars ↑</a></footer>
+</div>
+<script>
+const links=[...document.querySelectorAll('nav a')];
+const sections=links.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+entry.target.id));}})},{rootMargin:'-18% 0px -68% 0px'});
+sections.forEach(section=>observer.observe(section));
+</script>
+</body>
+</html>
